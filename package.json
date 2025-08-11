@@ -1,0 +1,26 @@
+{
+  "name": "natours",
+  "version": "1.0.0",
+  "main": "app.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vietthai3011/natours.git"
+  },
+  "author": "vietthai3011",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vietthai3011/natours/issues"
+  },
+  "homepage": "https://github.com/vietthai3011/natours#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.9.2"
+  }
+}
